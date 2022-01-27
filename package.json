@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
@@ -54,7 +54,7 @@
     "popper.js": "^1.16.1",
     "rxjs": "~6.5.4",
     "rxjs-compat": "^6.5.4",
-    "three": "^0.113.2",
+    "three": "^0.137.0",
     "three-full": "^17.1.0",
     "tslib": "^1.9.0",
     "zone.js": "~0.9.1"
